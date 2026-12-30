@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy — VIRAL ENGINE AI</title>
+<meta name="description" content="Privacy Policy for the VIRAL ENGINE AI application, including Google and YouTube API data-usage disclosures.">
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><img src="logo.png" alt="UNREANCLIPS logo"><b>UNREAN<span>CLIPS</span></b></a>
+    <nav class="links">
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="data-deletion.html">Data&nbsp;Deletion</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+<article class="doc">
+  <h1>Privacy Policy</h1>
+  <p class="eff">Application: <strong>VIRAL ENGINE AI</strong> · Channel: UNREANCLIPS · Effective date: December 29, 2026</p>
+
+  <p>VIRAL ENGINE AI (“the application”, “we”, “our”) is a desktop application that runs on the owner’s own Windows computer and helps the owner create and publish original short-form videos to their own YouTube channel. This policy explains what data the application handles, how it is stored and used, and how you can disconnect your account and delete your data.</p>
+
+  <div class="callout"><strong>Summary:</strong> The application runs locally on the owner’s PC. It does not operate a central server, it does not sell or share your data, and it does not use your YouTube data for advertising or to build profiles. The only external services it contacts on your behalf are Google’s and YouTube’s official APIs, to do exactly what you authorize.</div>
+
+  <h2>1. Who this applies to</h2>
+  <p>The application is operated by an individual owner for their own YouTube channel. The “user” is that owner. The application is not a public, multi-tenant service and does not create or host accounts for third parties.</p>
+
+  <h2>2. Information the application accesses</h2>
+  <p>When you choose to connect a YouTube account, you grant the application limited access through Google OAuth. Using that access, the application may handle:</p>
+  <ul>
+    <li><strong>Google OAuth tokens</strong> — an access token and a refresh token issued by Google so the application can act on your behalf without handling your password.</li>
+    <li><strong>Channel information</strong> — your channel’s id, name and basic profile, used to confirm that the correct channel is connected and to display it to you.</li>
+    <li><strong>Video content and metadata</strong> you create in the application (video files, titles, descriptions, tags, privacy status, audience and synthetic-content declarations) in order to upload them to your channel.</li>
+    <li><strong>YouTube Analytics</strong> for your own channel (such as views, watch time and retention), read only to show performance information back to you.</li>
+  </ul>
+  <p>The application does <strong>not</strong> request or store your Google password. It does not access your email, contacts, files, browsing history, or any Google data beyond the YouTube scopes listed in section 6.</p>
+
+  <h2>3. How information is stored</h2>
+  <ul>
+    <li><strong>OAuth tokens</strong> are stored locally on the owner’s PC in an encrypted credential vault using the Windows Data Protection API (DPAPI), scoped to the owner’s Windows user account. Tokens are not transmitted to us or to any third party other than Google when refreshing or using the authorized access.</li>
+    <li><strong>Operational data</strong> — content records, production history and uploaded-video ids — is stored in a local database (SQLite) and local folders on the owner’s PC.</li>
+    <li><strong>Analytics</strong> returned by YouTube is used to display reports and is not sold or shared.</li>
+  </ul>
+  <p>Because the application is local-first, your tokens and data never leave your computer except in the direct, authorized API calls the application makes to Google/YouTube.</p>
+
+  <h2>4. How information is used</h2>
+  <p>Information is used solely to provide the application’s features for you: confirming the connected channel, uploading videos you create, scheduling or publishing according to settings you configure, and showing you analytics for your own channel. The application does not use your data for advertising, does not transfer it to data brokers, and does not use it to train machine-learning models.</p>
+
+  <h2>5. Information sharing</h2>
+  <p>We do not sell, rent, or share your personal information. The application communicates only with Google/YouTube APIs to carry out the actions you authorize. We do not operate analytics, advertising, or tracking services that receive your data.</p>
+
+  <h2 id="google">6. Google &amp; YouTube API disclosures (Limited Use)</h2>
+  <p>The application uses <strong>YouTube API Services</strong> and Google APIs. By connecting your account you also agree to the
+    <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube Terms of Service</a> and acknowledge the
+    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+  <p>The requested OAuth scopes are:</p>
+  <ul>
+    <li><code>.../auth/youtube.readonly</code> — view your YouTube account (to confirm and display the connected channel);</li>
+    <li><code>.../auth/youtube.upload</code> — upload and manage the videos the application creates for your channel;</li>
+    <li><code>.../auth/yt-analytics.readonly</code> — view YouTube Analytics reports for your own channel.</li>
+  </ul>
+  <p>The application’s use and transfer of information received from Google APIs will adhere to the
+    <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>,
+    including the <strong>Limited Use</strong> requirements. Specifically, data obtained through these scopes is used only to provide and improve the user-facing features described in this policy, is not transferred to others except as necessary to provide those features or as required by law, is not used for advertising, and is not used to build profiles or train generalized AI/ML models. You can revoke the application’s access at any time (see section 8).</p>
+
+  <h2>7. Data retention</h2>
+  <p>Tokens and operational data are retained on the owner’s PC until the owner disconnects the account or deletes the data, or uninstalls the application and removes its data folder. There is no server-side copy for us to retain.</p>
+
+  <h2 id="deletion">8. Revoking access &amp; deleting data</h2>
+  <p>You are in control at all times:</p>
+  <ul>
+    <li><strong>In the application:</strong> open <em>Settings → Disconnect YouTube</em>. This revokes the stored token with Google and removes the locally stored credentials and cached report data.</li>
+    <li><strong>From your Google Account:</strong> you can revoke access at any time at
+      <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>.</li>
+    <li><strong>Local data:</strong> delete the application’s data folder on your PC to remove stored content and the local database.</li>
+  </ul>
+  <p>Step-by-step instructions are on the <a href="data-deletion.html">Account Disconnection &amp; Data Deletion</a> page.</p>
+
+  <h2>9. Security</h2>
+  <p>OAuth tokens are encrypted at rest with Windows DPAPI and are never displayed or copied into logs. The application authenticates with Google using the OAuth authorization-code flow with PKCE and a loopback redirect; it never asks for or stores your password.</p>
+
+  <h2>10. Children’s privacy</h2>
+  <p>The application is a creator tool intended for the adult owner who operates it. It is not directed to children and does not knowingly collect personal information from children.</p>
+
+  <h2>11. Changes to this policy</h2>
+  <p>We may update this policy as the application evolves. Material changes will be reflected on this page with a new effective date.</p>
+
+  <h2>12. Contact</h2>
+  <p>Questions or requests regarding this policy or your data: <a href="mailto:clipsunreal30@gmail.com">clipsunreal30@gmail.com</a>.</p>
+</article>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="row">
+      <span>© 2026 VIRAL ENGINE AI · UNREANCLIPS</span>
+      <span class="links">
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="data-deletion.html">Data Deletion</a>
+        <a href="mailto:clipsunreal30@gmail.com">Contact</a>
+      </span>
+    </div>
+    <p class="disc">VIRAL ENGINE AI is an independent application and is not endorsed by or affiliated with Google LLC or YouTube. This application uses YouTube API Services.</p>
+  </div>
+</footer>
+</body>
+</html>
