@@ -32,10 +32,10 @@
   <h2>1. Disconnect inside the application</h2>
   <ol>
     <li>Open <strong>VIRAL ENGINE AI</strong>.</li>
-    <li>Go to <strong>Settings → YouTube</strong>.</li>
-    <li>Click <strong>Disconnect YouTube</strong>.</li>
+    <li>Go to <strong>Settings</strong>.</li>
+    <li>Click <strong>Disconnect YouTube</strong> and confirm.</li>
   </ol>
-  <p>This revokes the stored OAuth token with Google and removes the locally stored credentials and any cached analytics/report data from the application.</p>
+  <p>This revokes the stored OAuth token with Google and removes the locally stored credentials and any cached analytics/report data from the application. Local upload-history records are kept so the application never re-uploads the same video; videos already on your channel are unaffected.</p>
 
   <h2>2. Revoke access from your Google Account</h2>
   <p>You can also remove the application’s access directly from Google:</p>
@@ -46,12 +46,12 @@
   </ol>
 
   <h2>3. Delete locally stored data</h2>
-  <p>To remove the content, settings and local database the application has stored on the PC:</p>
+  <p>To remove the settings, local database and generated media the application has stored on the PC:</p>
   <ol>
     <li>Close the application.</li>
-    <li>Delete the application’s data folder on the PC (its location is shown in <strong>Settings → Storage</strong>).</li>
+    <li>In the application’s installation folder on your PC, delete the <code>data</code> folder (local database and stored credentials) and the <code>content</code> folder (generated and uploaded media).</li>
   </ol>
-  <div class="note">Deleting the data folder permanently removes the local database, stored credentials and cached reports. Finished video files you want to keep should be moved out first.</div>
+  <div class="note">Deleting these folders permanently removes the local database, stored credentials, cached reports and media files. Finished videos you want to keep should be moved out first.</div>
 
   <h2>4. Videos already uploaded to YouTube</h2>
   <p>Videos that were uploaded to your YouTube channel are managed on YouTube itself. To change or remove them, use <a href="https://studio.youtube.com" target="_blank" rel="noopener">YouTube Studio</a>. Disconnecting the application does not delete videos already on your channel.</p>

@@ -40,7 +40,7 @@
     <li><strong>Google OAuth tokens</strong> — an access token and a refresh token issued by Google so the application can act on your behalf without handling your password.</li>
     <li><strong>Channel information</strong> — your channel’s id, name and basic profile, used to confirm that the correct channel is connected and to display it to you.</li>
     <li><strong>Video content and metadata</strong> you create in the application (video files, titles, descriptions, tags, privacy status, audience and synthetic-content declarations) in order to upload them to your channel.</li>
-    <li><strong>YouTube Analytics</strong> for your own channel (such as views, watch time and retention), read only to show performance information back to you.</li>
+    <li><strong>YouTube Analytics</strong> for your own channel (such as views, watch time and retention), read to show you performance and to help the application plan future content for your own channel.</li>
   </ul>
   <p>The application does <strong>not</strong> request or store your Google password. It does not access your email, contacts, files, browsing history, or any Google data beyond the YouTube scopes listed in section 6.</p>
 
@@ -48,15 +48,16 @@
   <ul>
     <li><strong>OAuth tokens</strong> are stored locally on the owner’s PC in an encrypted credential vault using the Windows Data Protection API (DPAPI), scoped to the owner’s Windows user account. Tokens are not transmitted to us or to any third party other than Google when refreshing or using the authorized access.</li>
     <li><strong>Operational data</strong> — content records, production history and uploaded-video ids — is stored in a local database (SQLite) and local folders on the owner’s PC.</li>
-    <li><strong>Analytics</strong> returned by YouTube is used to display reports and is not sold or shared.</li>
+    <li><strong>Analytics</strong> returned by YouTube is used to display reports and to inform content planning for your own channel; it is not sold or shared.</li>
+    <li><strong>Upload records</strong> — a local history of videos the application has uploaded — remain on the PC even after you disconnect, so the application never re-uploads the same video.</li>
   </ul>
   <p>Because the application is local-first, your tokens and data never leave your computer except in the direct, authorized API calls the application makes to Google/YouTube.</p>
 
   <h2>4. How information is used</h2>
-  <p>Information is used solely to provide the application’s features for you: confirming the connected channel, uploading videos you create, scheduling or publishing according to settings you configure, and showing you analytics for your own channel. The application does not use your data for advertising, does not transfer it to data brokers, and does not use it to train machine-learning models.</p>
+  <p>Information is used solely to provide the application’s features for you: confirming the connected channel, uploading videos you create, scheduling or publishing according to settings you configure, showing you analytics for your own channel, and using that analytics to inform the application’s content and scheduling suggestions for your channel. The application does not use your data for advertising, does not transfer it to data brokers, and does not use your YouTube data to train machine-learning models.</p>
 
   <h2>5. Information sharing</h2>
-  <p>We do not sell, rent, or share your personal information. The application communicates only with Google/YouTube APIs to carry out the actions you authorize. We do not operate analytics, advertising, or tracking services that receive your data.</p>
+  <p>We do not sell, rent, or share your personal information, and we do not operate analytics, advertising, or tracking services that receive your data. The application transmits your YouTube account data and OAuth tokens only to Google/YouTube, to carry out the actions you authorize. To create videos locally, the application may download open-source software and AI models from providers such as GitHub and Hugging Face; these downloads do not include your personal data or YouTube account data.</p>
 
   <h2 id="google">6. Google &amp; YouTube API disclosures (Limited Use)</h2>
   <p>The application uses <strong>YouTube API Services</strong> and Google APIs. By connecting your account you also agree to the
@@ -67,6 +68,7 @@
     <li><code>.../auth/youtube.readonly</code> — view your YouTube account (to confirm and display the connected channel);</li>
     <li><code>.../auth/youtube.upload</code> — upload and manage the videos the application creates for your channel;</li>
     <li><code>.../auth/yt-analytics.readonly</code> — view YouTube Analytics reports for your own channel.</li>
+    <li><code>.../auth/yt-analytics-monetary.readonly</code> — <em>optional</em>; requested only if you enable the YouTube Partner Program revenue option in Settings, to show revenue figures for your own channel.</li>
   </ul>
   <p>The application’s use and transfer of information received from Google APIs will adhere to the
     <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>,
@@ -78,7 +80,7 @@
   <h2 id="deletion">8. Revoking access &amp; deleting data</h2>
   <p>You are in control at all times:</p>
   <ul>
-    <li><strong>In the application:</strong> open <em>Settings → Disconnect YouTube</em>. This revokes the stored token with Google and removes the locally stored credentials and cached report data.</li>
+    <li><strong>In the application:</strong> open <em>Settings</em> and click <em>Disconnect YouTube</em>. This revokes the stored token with Google and removes the locally stored credentials and cached report data (local upload-history records remain, to prevent duplicate uploads).</li>
     <li><strong>From your Google Account:</strong> you can revoke access at any time at
       <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>.</li>
     <li><strong>Local data:</strong> delete the application’s data folder on your PC to remove stored content and the local database.</li>
