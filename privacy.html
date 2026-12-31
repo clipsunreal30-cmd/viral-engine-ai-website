@@ -25,11 +25,11 @@
 <main class="wrap">
 <article class="doc">
   <h1>Privacy Policy</h1>
-  <p class="eff">Application: <strong>VIRAL ENGINE AI</strong> · Channel: UNREANCLIPS · Effective date: December 29, 2026</p>
+  <p class="eff">Application: <strong>VIRAL ENGINE AI</strong> · Channel: UNREANCLIPS · Effective date: December 30, 2026</p>
 
   <p>VIRAL ENGINE AI (“the application”, “we”, “our”) is a desktop application that runs on the owner’s own Windows computer and helps the owner create and publish original short-form videos to their own YouTube channel. This policy explains what data the application handles, how it is stored and used, and how you can disconnect your account and delete your data.</p>
 
-  <div class="callout"><strong>Summary:</strong> The application runs locally on the owner’s PC. It does not operate a central server, it does not sell or share your data, and it does not use your YouTube data for advertising or to build profiles. The only external services it contacts on your behalf are Google’s and YouTube’s official APIs, to do exactly what you authorize.</div>
+  <div class="callout"><strong>Summary:</strong> The application runs locally on the owner’s PC. It does not operate a central server, it does not sell or share your data, and it does not use your YouTube data for advertising or to build profiles. It uses official Google and YouTube APIs for channel operations. Optional research may also read public story feeds without sending your YouTube information to those sources.</div>
 
   <h2>1. Who this applies to</h2>
   <p>The application is operated by an individual owner for their own YouTube channel. The “user” is that owner. The application is not a public, multi-tenant service and does not create or host accounts for third parties.</p>
@@ -39,8 +39,8 @@
   <ul>
     <li><strong>Google OAuth tokens</strong> — an access token and a refresh token issued by Google so the application can act on your behalf without handling your password.</li>
     <li><strong>Channel information</strong> — your channel’s id, name and basic profile, used to confirm that the correct channel is connected and to display it to you.</li>
-    <li><strong>Video content and metadata</strong> you create in the application (video files, titles, descriptions, tags, privacy status, audience and synthetic-content declarations) in order to upload them to your channel.</li>
-    <li><strong>YouTube Analytics</strong> for your own channel (such as views, watch time and retention), read to show you performance reports for your own channel.</li>
+    <li><strong>Video content and metadata</strong> you create in the application (video files, titles, descriptions, tags, privacy status, audience and synthetic-content declarations) for upload and discovery. The application also reads your uploads and playlists to show current metadata, back up originals, organize episodes, and apply or restore edits that you request. It retrieves public video search results for dated topic research.</li>
+    <li><strong>YouTube Analytics</strong> for your own channel (including views, watch time, retention, search referrals and search terms where available), read to show you performance reports for your own channel.</li>
   </ul>
   <p>The application does <strong>not</strong> request or store your Google password. It does not access your email, contacts, files, browsing history, or any Google data beyond the YouTube scopes listed in section 6.</p>
 
@@ -66,6 +66,7 @@
   <p>The requested OAuth scopes are:</p>
   <ul>
     <li><code>.../auth/youtube.readonly</code> — view your YouTube account (to confirm and display the connected channel);</li>
+    <li><code>.../auth/youtube.force-ssl</code> — optional separate authorization to edit existing video titles, descriptions, tags and categories and organize playlists. Google includes broader permissions in this scope. This application does not use it to delete videos or change their visibility.</li>
     <li><code>.../auth/youtube.upload</code> — upload and manage the videos the application creates for your channel;</li>
     <li><code>.../auth/yt-analytics.readonly</code> — view YouTube Analytics reports for your own channel.</li>
     <li><code>.../auth/yt-analytics-monetary.readonly</code> — <em>optional</em>; requested only if you enable the YouTube Partner Program revenue option in Settings, to show revenue figures for your own channel.</li>
@@ -75,7 +76,8 @@
     including the <strong>Limited Use</strong> requirements. Specifically, data obtained through these scopes is used only to provide and improve the user-facing features described in this policy, is not transferred to others except as necessary to provide those features or as required by law, is not used for advertising, and is not used to build profiles or train generalized AI/ML models. You can revoke the application’s access at any time (see section 8).</p>
 
   <h2>7. Data retention</h2>
-  <p>Tokens and operational data are retained on the owner’s PC until the owner disconnects the account or deletes the data, or uninstalls the application and removes its data folder. There is no server-side copy for us to retain.</p>
+  <p>The SEO &amp; Trends page keeps encrypted local snapshots of original and updated video metadata, public search results and performance reports. Windows DPAPI protects these files. The application expires these snapshots after 29 days and removes them on disconnect. Use Clear SEO data to remove them sooner. Removing an original snapshot ends the option to restore that version. Weekly reviews refresh reports for the owner. They do not change videos. Metadata suggestions use the creator’s local material, separate from YouTube statistics.</p>
+  <p>Other tokens and operational data are retained on the owner’s PC until the owner disconnects the account or deletes the data, or uninstalls the application and removes its data folder. There is no server-side copy for us to retain.</p>
 
   <h2 id="deletion">8. Revoking access &amp; deleting data</h2>
   <p>You are in control at all times:</p>
